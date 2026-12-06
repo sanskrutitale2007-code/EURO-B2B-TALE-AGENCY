@@ -1,0 +1,11 @@
+{
+  "name": "euro-b2b-wholesale",
+  "version": "1.0.0",
+  "description": "Smart Confectionery Wholesale Ordering System",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dev": "node server.js" },
+  "dependencies": {
+    "express": "^4.21.2",
+    "sqlite3": "^5.1.7"
+  }
+}
